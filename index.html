@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Edgington Construction Inc. | We Put the Beauty Back Into Your Yard | Tulsa, OK</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest"></script>
+<style>
+/* ═══════════════════════════════════════════════════════════════
+   Edgington Construction Inc. — V5 Contractor Preview
+   Hardscaping / Retaining Walls / Masonry / Drainage / Outdoor Living
+   Tulsa, OK
+   ═══════════════════════════════════════════════════════════════ */
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;color:#1e293b;background:#f8fafc;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;line-height:1.6;padding-bottom:0}
+::selection{background:var(--accent);color:var(--accent-text)}
+
+/* ── Brand Theme Variables ── */
+:root{
+  --brand:#009dcb;
+  --brand-dark:#0a2a35;
+  --brand-dark-rgb:10,42,53;
+  --brand-mid:#0d4458;
+  --accent:#009dcb;
+  --accent-hover:#0080a6;
+  --accent-text:#ffffff;
+  --accent-rgb:0,157,203;
+  --slate-50:#f8fafc;
+  --slate-100:#f1f5f9;
+  --slate-200:#e2e8f0;
+  --slate-300:#cbd5e1;
+  --slate-400:#94a3b8;
+  --slate-500:#64748b;
+  --slate-600:#475569;
+  --slate-700:#334155;
+  --slate-800:#1e293b;
+  --slate-900:#0f172a;
+}
+
+.container{max-width:1280px;margin:0 auto;padding:0 24px}
+
+/* ─── Navigation ─── */
+.nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:16px 24px;transition:all 0.35s ease}
+.nav-inner{max-width:1280px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
+.nav-logo{display:flex;align-items:center;gap:8px;text-decoration:none}
+.nav-logo img{height:44px;width:auto;display:block;transition:filter 0.35s ease;filter:drop-shadow(0 2px 6px rgba(0,0,0,0.45))}
+.nav-logo-text{display:none;font-size:22px;letter-spacing:-0.025em;font-weight:700;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,0.3)}
+.nav-links{display:flex;align-items:center;gap:32px}
+.nav-links a{color:rgba(255,255,255,0.9);text-decoration:none;font-size:14px;font-weight:500;transition:color 0.2s}
+.nav-links a:hover{color:var(--accent)}
+.nav-cta{background:var(--accent);color:var(--accent-text) !important;padding:10px 24px;border-radius:100px;font-size:14px;font-weight:600;transition:background 0.2s}
+.nav-cta:hover{background:var(--accent-hover) !important}
+
+.nav-scrolled{background:rgba(255,255,255,0.97);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 1px 3px rgba(0,0,0,0.06);padding:10px 24px}
+.nav-scrolled .nav-logo img{filter:none}
+.nav-scrolled .nav-logo-text{color:var(--brand)}
+.nav-scrolled .nav-links a{color:var(--slate-600)}
+.nav-scrolled .nav-links a:hover{color:var(--accent)}
+.nav-scrolled .nav-cta{background:var(--brand) !important;color:#fff !important}
+.nav-scrolled .nav-cta:hover{background:var(--brand-dark) !important}
+
+/* ─── Hero ─── */
+.hero{position:relative;min-height:92vh;display:flex;align-items:center;justify-content:center;clip-path:polygon(0 0,100% 0,100% 88%,50% 100%,0 88%)}
+.hero-bg{position:absolute;inset:0;background-size:cover;background-position:center;background-color:var(--brand-dark)}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(var(--brand-dark-rgb),0.85),rgba(var(--brand-dark-rgb),0.55) 45%,rgba(var(--brand-dark-rgb),0.92))}
+.hero-content{position:relative;z-index:2;text-align:center;max-width:900px;padding:0 16px 80px;margin-top:80px}
+.hero-label{font-size:12px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);margin-bottom:16px;display:block}
+.hero h1{font-size:clamp(32px,5vw,60px);letter-spacing:-0.025em;font-weight:600;color:#fff;line-height:1.1;margin-bottom:24px}
+.hero-intro{font-size:16px;color:var(--slate-300);max-width:640px;margin:0 auto 40px;line-height:1.625;font-weight:500}
+.hero-stats{display:flex;gap:48px;justify-content:center;margin-bottom:40px;flex-wrap:wrap}
+.hero-stat .number{font-size:36px;letter-spacing:-0.025em;font-weight:600;color:#fff}
+.hero-stat .label{font-size:14px;font-weight:500;color:var(--slate-400);margin-top:4px}
+.hero-buttons{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+
+/* ─── Buttons ─── */
+.btn{padding:14px 32px;border-radius:100px;font-size:16px;font-weight:600;text-decoration:none;display:inline-block;transition:all 0.2s;border:none;cursor:pointer}
+.btn-accent{background:var(--accent);color:var(--accent-text)}
+.btn-accent:hover{background:var(--accent-hover)}
+.btn-outline-white{background:transparent;border:1px solid #fff;color:#fff}
+.btn-outline-white:hover{background:rgba(255,255,255,0.1)}
+.btn-brand{background:var(--brand);color:#fff}
+.btn-brand:hover{background:var(--brand-dark)}
+.btn-ghost-accent{background:rgba(0,157,203,0.12);color:var(--accent);font-size:14px;padding:10px 24px}
+.btn-ghost-accent:hover{background:rgba(0,157,203,0.22)}
+
+/* ─── Section Headers ─── */
+.section{padding:96px 0}
+.section-alt{background:var(--slate-50)}
+.section-header{text-align:center;margin-bottom:64px}
+.section-label{font-size:12px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);margin-bottom:8px;display:block}
+.section-title{font-size:clamp(28px,3.5vw,40px);letter-spacing:-0.025em;font-weight:600;color:var(--slate-900)}
+.section-subtitle{font-size:16px;color:var(--slate-600);max-width:640px;margin:12px auto 0;line-height:1.625;font-weight:400}
+
+/* ─── Service Cards (Photo-Rich) ─── */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.card{background:#fff;border-radius:1.5rem;padding:0;border:1px solid var(--slate-100);transition:all 0.3s;text-align:center;overflow:hidden}
+.card:hover{box-shadow:0 25px 50px -12px rgba(0,0,0,0.08),0 25px 50px -12px rgba(203,213,225,0.5);transform:translateY(-2px)}
+.card-photo{position:relative;width:100%;aspect-ratio:16/10;overflow:hidden;background:var(--slate-100)}
+.card-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.6s cubic-bezier(0.16,1,0.3,1)}
+.card:hover .card-photo img{transform:scale(1.04)}
+.card-icon{width:64px;height:64px;background:#fff;border:4px solid #fff;border-radius:1rem;display:flex;align-items:center;justify-content:center;margin:-32px auto 16px;color:var(--brand);position:relative;z-index:1;box-shadow:0 4px 12px rgba(0,0,0,0.08)}
+.card-icon svg{width:32px;height:32px}
+.card-body{padding:0 32px 32px}
+.card h3{font-size:20px;letter-spacing:-0.025em;font-weight:600;color:var(--slate-900);margin-bottom:12px}
+.card p{font-size:16px;color:var(--slate-600);line-height:1.625}
+
+.card-dark{background:var(--brand-dark);border-color:rgba(255,255,255,0.05);box-shadow:0 25px 50px -12px rgba(0,0,0,0.25)}
+.card-dark:hover{box-shadow:0 25px 50px -12px rgba(0,0,0,0.35)}
+.card-dark .card-icon{background:var(--brand-dark);border-color:var(--brand-dark);color:var(--accent)}
+.card-dark h3{color:#fff}
+.card-dark p{color:var(--slate-300)}
+.card-dark .card-photo{background:rgba(255,255,255,0.05)}
+
+/* ─── About: Two-Column with Photo Features ─── */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.about-label{font-size:12px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);margin-bottom:16px;display:block}
+.about-title{font-size:clamp(28px,3.5vw,40px);letter-spacing:-0.025em;font-weight:600;color:var(--slate-900);margin-bottom:24px}
+.about-text{font-size:16px;color:var(--slate-600);line-height:1.625;margin-bottom:24px}
+.about-stats{display:flex;gap:48px;border-top:1px solid var(--slate-200);padding-top:32px;margin-top:32px;flex-wrap:wrap}
+.about-stats h4{font-size:24px;letter-spacing:-0.025em;font-weight:600;color:var(--slate-900);margin-bottom:4px}
+.about-stats p{font-size:14px;font-weight:500;color:var(--slate-500)}
+.about-features{display:flex;flex-direction:column;gap:32px}
+.about-feature{display:flex;gap:24px;align-items:flex-start}
+.about-feature-photo{width:96px;height:96px;min-width:96px;border-radius:1.25rem;overflow:hidden;background:var(--slate-100)}
+.about-feature-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.about-feature h3{font-size:20px;letter-spacing:-0.025em;font-weight:600;color:var(--slate-900);margin-bottom:8px}
+.about-feature p{font-size:16px;color:var(--slate-600);line-height:1.625}
+
+/* ─── Project Gallery ─── */
+.gallery-section{padding:96px 0;background:var(--slate-50)}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.gallery-tile{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:1.25rem;background:var(--slate-100);cursor:pointer}
+.gallery-tile img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.6s cubic-bezier(0.16,1,0.3,1)}
+.gallery-tile:hover img{transform:scale(1.05)}
+.gallery-caption{position:absolute;left:0;right:0;bottom:0;padding:16px 20px;color:#fff;font-size:14px;font-weight:500;background:linear-gradient(to top,rgba(0,0,0,0.7),rgba(0,0,0,0));opacity:0;transition:opacity 0.3s}
+.gallery-tile:hover .gallery-caption{opacity:1}
+
+/* ─── Service Areas ─── */
+.area-pills{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:32px}
+.area-pill{padding:10px 24px;background:#fff;border:1px solid var(--slate-100);border-radius:100px;font-size:14px;font-weight:500;color:var(--slate-700);transition:all 0.2s}
+.area-pill:hover{border-color:var(--brand);background:var(--slate-50)}
+
+/* ─── Dark Section Island ─── */
+.dark-island{background:var(--brand-dark);border-radius:3rem;margin:0 24px;padding:96px 24px;position:relative;overflow:hidden}
+.dark-island::before{content:'';position:absolute;inset:0;opacity:0.06;background-image:radial-gradient(circle at 2px 2px,#fff 1px,transparent 0);background-size:40px 40px}
+.dark-island .container{position:relative;z-index:1}
+.dark-island .section-label{color:var(--accent)}
+.dark-island .section-title{color:#fff}
+.dark-island .section-subtitle{color:var(--slate-400)}
+
+.dark-card{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.06);border-radius:1.5rem;padding:32px;transition:all 0.3s}
+.dark-card:hover{background:rgba(255,255,255,0.07);border-color:rgba(255,255,255,0.1);box-shadow:0 20px 40px rgba(0,0,0,0.2)}
+.dark-card .star-row{display:flex;gap:4px;margin-bottom:16px}
+.dark-card .star-row svg{width:16px;height:16px;color:#fbbf24;fill:#fbbf24;stroke:#fbbf24}
+.dark-card .review-text{font-size:16px;color:rgba(255,255,255,0.7);line-height:1.625;font-style:italic;margin-bottom:24px}
+.dark-card .review-author{font-size:18px;letter-spacing:-0.025em;font-weight:600;color:#fff}
+.dark-card .review-meta{font-size:13px;color:var(--slate-400);margin-top:4px}
+
+/* ─── Testimonials Grid ─── */
+.testimonials-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+
+/* ─── Contact Form Section ─── */
+.contact-section{padding:96px 0;background:#fff}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start;max-width:1280px;margin:0 auto;padding:0 24px}
+.contact-form-card{background:#fff;border-radius:1.5rem;border:1px solid var(--slate-200);padding:48px;box-shadow:0 4px 24px rgba(0,0,0,0.05)}
+.contact-form-card h2{font-size:clamp(22px,2.5vw,30px);letter-spacing:-0.025em;font-weight:600;color:var(--slate-900);margin-bottom:8px}
+.contact-form-card .form-subtitle{font-size:15px;color:var(--slate-500);margin-bottom:32px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+.form-group{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+.form-group label{font-size:13px;font-weight:600;color:var(--slate-700)}
+.form-group input,
+.form-group select,
+.form-group textarea{width:100%;padding:12px 16px;border:1px solid var(--slate-200);border-radius:0.75rem;font-size:15px;font-family:'Inter',sans-serif;color:var(--slate-800);background:#fff;outline:none;transition:border-color 0.2s,box-shadow 0.2s}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(0,157,203,0.12)}
+.form-group textarea{resize:vertical;min-height:120px}
+.form-submit{width:100%;padding:15px 32px;background:var(--accent);color:#fff;border:none;border-radius:100px;font-size:16px;font-weight:600;font-family:'Inter',sans-serif;cursor:pointer;transition:background 0.2s;margin-top:8px}
+.form-submit:hover{background:var(--accent-hover)}
+
+.contact-info-card{background:var(--brand-dark);border-radius:1.5rem;padding:48px;position:relative;overflow:hidden}
+.contact-info-card::before{content:'';position:absolute;inset:0;opacity:0.06;background-image:radial-gradient(circle at 2px 2px,#fff 1px,transparent 0);background-size:40px 40px}
+.contact-info-card>*{position:relative;z-index:1}
+.contact-info-card h2{font-size:clamp(22px,2.5vw,28px);letter-spacing:-0.025em;font-weight:600;color:#fff;margin-bottom:8px}
+.contact-info-card .info-subtitle{font-size:15px;color:var(--slate-400);margin-bottom:40px}
+.contact-info-item{display:flex;align-items:flex-start;gap:16px;margin-bottom:28px}
+.contact-info-icon{width:44px;height:44px;min-width:44px;background:rgba(0,157,203,0.15);border-radius:0.75rem;display:flex;align-items:center;justify-content:center;color:var(--accent)}
+.contact-info-icon svg{width:20px;height:20px}
+.contact-info-item .info-label{font-size:12px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--slate-400);margin-bottom:4px}
+.contact-info-item .info-value{font-size:15px;color:#fff;font-weight:500}
+.contact-info-item .info-value a{color:#fff;text-decoration:none;transition:color 0.2s}
+.contact-info-item .info-value a:hover{color:var(--accent)}
+.contact-cta-btn{display:block;width:100%;padding:15px 32px;background:var(--accent);color:#fff;border:none;border-radius:100px;font-size:16px;font-weight:600;text-align:center;text-decoration:none;transition:background 0.2s;margin-top:40px}
+.contact-cta-btn:hover{background:var(--accent-hover)}
+
+/* ─── Footer ─── */
+.footer{background:var(--brand-dark);color:var(--slate-300);padding:80px 0 48px;border-radius:3rem 3rem 0 0;margin-top:40px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;border-bottom:1px solid rgba(255,255,255,0.1);padding-bottom:48px;margin-bottom:32px}
+.footer-brand{display:flex;align-items:center;gap:8px;margin-bottom:24px}
+.footer-brand img{height:56px;width:auto;filter:drop-shadow(0 2px 6px rgba(0,0,0,0.35))}
+.footer-brand-text{display:none;font-size:24px;letter-spacing:-0.025em;font-weight:700;color:#fff}
+.footer-desc{font-size:14px;color:var(--slate-400);line-height:1.625;max-width:300px;margin-bottom:32px}
+.footer-social{display:flex;gap:12px}
+.footer-social a{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,0.05);display:flex;align-items:center;justify-content:center;color:var(--slate-400);transition:all 0.2s;text-decoration:none}
+.footer-social a:hover{background:var(--accent);color:var(--brand-dark)}
+.footer-social a svg{width:16px;height:16px}
+.footer h4{font-size:18px;letter-spacing:-0.025em;font-weight:600;color:#fff;margin-bottom:24px}
+.footer ul{list-style:none;display:flex;flex-direction:column;gap:16px}
+.footer ul a{color:var(--slate-400);text-decoration:none;font-size:14px;font-weight:500;transition:color 0.2s}
+.footer ul a:hover{color:var(--accent)}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:500;color:var(--slate-500)}
+
+/* ─── Mobile CTA Bar ─── */
+.mobile-cta{display:none;position:fixed;bottom:0;left:0;right:0;z-index:999;background:var(--accent);color:#fff;font-size:16px;font-weight:700;text-align:center;padding:18px 24px;text-decoration:none;letter-spacing:0.01em}
+.mobile-cta:hover{background:var(--accent-hover)}
+
+/* ─── Scroll Animations ─── */
+[data-reveal]{opacity:0;transition:opacity 0.8s cubic-bezier(0.16,1,0.3,1),transform 0.8s cubic-bezier(0.16,1,0.3,1)}
+[data-reveal="up"]{transform:translateY(32px)}
+[data-reveal="fade"]{transform:none}
+[data-reveal="scale"]{transform:scale(0.94)}
+[data-reveal].visible{opacity:1;transform:none}
+.hero-content [data-reveal]{transition-delay:calc(var(--i,0) * 0.1s)}
+
+.card,.dark-card,.area-pill,.gallery-tile{opacity:0;transform:translateY(20px);transition:opacity 0.6s cubic-bezier(0.16,1,0.3,1),transform 0.6s cubic-bezier(0.16,1,0.3,1),box-shadow 0.3s,border-color 0.3s,background 0.3s}
+.card-grid.visible .card,
+.testimonials-grid.visible .dark-card,
+.gallery-grid.visible .gallery-tile{opacity:1;transform:none}
+.card-grid.visible .card:nth-child(1),.testimonials-grid.visible .dark-card:nth-child(1),.gallery-grid.visible .gallery-tile:nth-child(1){transition-delay:0.05s}
+.card-grid.visible .card:nth-child(2),.testimonials-grid.visible .dark-card:nth-child(2),.gallery-grid.visible .gallery-tile:nth-child(2){transition-delay:0.12s}
+.card-grid.visible .card:nth-child(3),.testimonials-grid.visible .dark-card:nth-child(3),.gallery-grid.visible .gallery-tile:nth-child(3){transition-delay:0.19s}
+.card-grid.visible .card:nth-child(4),.gallery-grid.visible .gallery-tile:nth-child(4){transition-delay:0.26s}
+.card-grid.visible .card:nth-child(5),.gallery-grid.visible .gallery-tile:nth-child(5){transition-delay:0.33s}
+.card-grid.visible .card:nth-child(6),.gallery-grid.visible .gallery-tile:nth-child(6){transition-delay:0.40s}
+
+.area-pills.visible .area-pill{opacity:1;transform:none}
+.area-pills.visible .area-pill:nth-child(1){transition-delay:0.02s}
+.area-pills.visible .area-pill:nth-child(2){transition-delay:0.04s}
+.area-pills.visible .area-pill:nth-child(3){transition-delay:0.06s}
+.area-pills.visible .area-pill:nth-child(4){transition-delay:0.08s}
+.area-pills.visible .area-pill:nth-child(5){transition-delay:0.10s}
+.area-pills.visible .area-pill:nth-child(6){transition-delay:0.12s}
+.area-pills.visible .area-pill:nth-child(7){transition-delay:0.14s}
+.area-pills.visible .area-pill:nth-child(8){transition-delay:0.16s}
+.area-pills.visible .area-pill:nth-child(9){transition-delay:0.18s}
+
+/* ─── Tablet ─── */
+@media(max-width:1024px){
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .testimonials-grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .gallery-grid{grid-template-columns:repeat(2,1fr)}
+  .contact-grid{grid-template-columns:1fr}
+  .contact-form-card{padding:36px}
+  .contact-info-card{padding:36px}
+}
+
+/* ─── Mobile ─── */
+@media(max-width:768px){
+  body{padding-bottom:72px}
+  .hero{min-height:100vh;clip-path:polygon(0 0,100% 0,100% 93%,50% 100%,0 93%)}
+  .hero h1{font-size:32px}
+  .hero-content{margin-top:100px}
+  .hero-stats{gap:28px}
+  .card-grid{grid-template-columns:1fr}
+  .testimonials-grid{grid-template-columns:1fr}
+  .about-grid{grid-template-columns:1fr;gap:40px}
+  .nav-links{display:none}
+  .dark-island{border-radius:1.5rem;margin:0 12px;padding:64px 16px}
+  .footer{border-radius:1.5rem 1.5rem 0 0}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;gap:12px;text-align:center}
+  .about-stats{gap:28px}
+  .gallery-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr;padding:0 16px}
+  .contact-form-card{padding:28px 20px}
+  .contact-info-card{padding:28px 20px}
+  .form-row{grid-template-columns:1fr}
+  .mobile-cta{display:block}
+  .section{padding:64px 0}
+  .gallery-section{padding:64px 0}
+  .contact-section{padding:64px 0}
+}
+</style>
+</head>
+<body>
+
+<!-- ─── Navigation ─── -->
+<nav class="nav" id="main-nav">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <img src="https://pub.hyperagent.com/api/published/pbf01KSG0J371_HEWW5RJJYCX855FQ/edgington_logo.png" alt="Edgington Construction Inc. logo">
+      <span class="nav-logo-text">Edgington Construction</span>
+    </a>
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#about">About</a>
+      <a href="#areas">Service Areas</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact" class="nav-cta">Get a Quote</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ─── Hero ─── -->
+<div class="hero" id="hero">
+  <div class="hero-bg" style="background-image:url('https://www.edgingtonconstruction.com/uploads/yard-retaining-walls.jpg')"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <span class="hero-label" data-reveal="fade" style="--i:0">Hardscaping &amp; Outdoor Living — Tulsa, OK</span>
+    <h1 data-reveal="up" style="--i:1">We Put the Beauty Back Into Your Yard</h1>
+    <p class="hero-intro" data-reveal="up" style="--i:2">Family-owned retaining wall, masonry, and outdoor living specialists serving the Tulsa metro for over 20 years. Built right. Built to last.</p>
+    <div class="hero-stats" data-reveal="up" style="--i:3">
+      <div class="hero-stat">
+        <div class="number">580+</div>
+        <div class="label">Projects Completed</div>
+      </div>
+      <div class="hero-stat">
+        <div class="number">430+</div>
+        <div class="label">Happy Clients</div>
+      </div>
+      <div class="hero-stat">
+        <div class="number">5.0★</div>
+        <div class="label">Google Rating</div>
+      </div>
+    </div>
+    <div class="hero-buttons" data-reveal="up" style="--i:4">
+      <a href="tel:9184029909" class="btn btn-accent">Call (918) 402-9909</a>
+      <a href="#services" class="btn btn-outline-white">Our Services</a>
+    </div>
+  </div>
+</div>
+
+<!-- ─── Services (Photo-Rich Cards) ─── -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label" data-reveal="fade">Our Services</span>
+      <h2 class="section-title" data-reveal="up">From Retaining Walls to Complete Outdoor Spaces</h2>
+      <p class="section-subtitle" data-reveal="up">Edgington Construction handles every aspect of hardscaping and outdoor living — walls that hold, patios that wow, and drainage that works.</p>
+    </div>
+    <div class="card-grid">
+
+      <!-- Card 1: Retaining Walls (light) -->
+      <div class="card">
+        <div class="card-photo">
+          <img src="https://www.edgingtonconstruction.com/uploads/IMG_4486.jpg" alt="Retaining Walls">
+        </div>
+        <div class="card-icon">
+          <i data-lucide="mountain" stroke-width="1.5"></i>
+        </div>
+        <div class="card-body">
+          <h3>Retaining Walls</h3>
+          <p>Engineered retaining walls that stop erosion, level your terrain, and add lasting curb appeal — built to handle Oklahoma soil and weather.</p>
+        </div>
+      </div>
+
+      <!-- Card 2: Outdoor Living (dark) -->
+      <div class="card card-dark">
+        <div class="card-photo">
+          <img src="https://www.edgingtonconstruction.com/uploads/Optimized-Fire_Pit2_4.jpg" alt="Outdoor Living Spaces">
+        </div>
+        <div class="card-icon">
+          <i data-lucide="flame" stroke-width="1.5"></i>
+        </div>
+        <div class="card-body">
+          <h3>Outdoor Living</h3>
+          <p>Fire pits, seating walls, and outdoor rooms designed for the way you actually use your yard — beautiful spaces built for Tulsa summers.</p>
+        </div>
+      </div>
+
+      <!-- Card 3: Patio Design (light) -->
+      <div class="card">
+        <div class="card-photo">
+          <img src="https://www.edgingtonconstruction.com/uploads/Tulsa_Patio_Design.jpg" alt="Patio Design">
+        </div>
+        <div class="card-icon">
+          <i data-lucide="grid-2x2" stroke-width="1.5"></i>
+        </div>
+        <div class="card-body">
+          <h3>Patio Design</h3>
+          <p>Custom-designed patios using natural stone, pavers, and concrete — finished to complement your home and maximize outdoor enjoyment.</p>
+        </div>
+      </div>
+
+      <!-- Card 4: Concrete & Masonry (light) -->
+      <div class="card">
+        <div class="card-photo">
+          <img src="https://www.edgingtonconstruction.com/uploads/Tulsa_Concrete_Block_Wall.jpg" alt="Concrete and Masonry">
+        </div>
+        <div class="card-icon">
+          <i data-lucide="layers" stroke-width="1.5"></i>
+        </div>
+        <div class="card-body">
+          <h3>Concrete &amp; Masonry</h3>
+          <p>Block walls, concrete work, and precision masonry — structural solutions that perform for decades while looking sharp from day one.</p>
+        </div>
+      </div>
+
+      <!-- Card 5: Landscaping (dark) -->
+      <div class="card card-dark">
+        <div class="card-photo">
+          <img src="https://images.unsplash.com/photo-1734303023491-db8037a21f09?fm=jpg&q=60&w=1200&auto=format&fit=crop" alt="Landscaping">
+        </div>
+        <div class="card-icon">
+          <i data-lucide="trees" stroke-width="1.5"></i>
+        </div>
+        <div class="card-body">
+          <h3>Landscaping</h3>
+          <p>Grading, drainage, planting, and ground preparation — the finishing touches that tie your hardscape together into a complete outdoor environment.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ─── Project Gallery ─── -->
+<section class="gallery-section" id="gallery">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label" data-reveal="fade">Our Work</span>
+      <h2 class="section-title" data-reveal="up">Craftsmanship You Can See</h2>
+      <p class="section-subtitle" data-reveal="up">Every project reflects 20 years of hands-on experience in Tulsa — from precision stone work to complete yard transformations.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-tile">
+        <img src="https://images.unsplash.com/photo-1701850009190-2859ba2aeea6?fm=jpg&q=60&w=1200&auto=format&fit=crop" alt="Precision Stone Masonry">
+        <div class="gallery-caption">Precision Stone Masonry</div>
+      </div>
+      <div class="gallery-tile">
+        <img src="https://images.unsplash.com/photo-1603518147824-0d8ed2132213?fm=jpg&q=60&w=1200&auto=format&fit=crop" alt="Custom Masonry Detail">
+        <div class="gallery-caption">Custom Masonry Detail</div>
+      </div>
+      <div class="gallery-tile">
+        <img src="https://images.unsplash.com/photo-1605117882932-f9e32b03fea9?fm=jpg&q=60&w=1200&auto=format&fit=crop" alt="Landscape Maintenance">
+        <div class="gallery-caption">Landscape Maintenance</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── About: Two-Column with Photo Features ─── -->
+<section class="section section-alt" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div>
+        <span class="about-label" data-reveal="fade">About Edgington Construction</span>
+        <h2 class="about-title" data-reveal="up">The Crew That Built Tulsa's Backyards for 20 Years</h2>
+        <p class="about-text" data-reveal="up">Edgington Construction has been transforming Tulsa-area properties for over two decades. Larry Edgington and his crew specialize in retaining walls, outdoor living spaces, drainage solutions, and everything that connects your home to your yard.</p>
+        <p class="about-text" data-reveal="up">We're a family-owned, BBB-accredited company that shows up when we say we will, communicates clearly throughout the project, and follows up after the job to make sure it's right. 580 projects and counting.</p>
+        <a href="#contact" class="btn btn-ghost-accent" data-reveal="up">Get a Free Estimate</a>
+        <div class="about-stats" data-reveal="up">
+          <div>
+            <h4>20+</h4>
+            <p>Years in Tulsa</p>
+          </div>
+          <div>
+            <h4>580+</h4>
+            <p>Projects Completed</p>
+          </div>
+          <div>
+            <h4>5.0★</h4>
+            <p>Google Rating</p>
+          </div>
+        </div>
+      </div>
+      <div class="about-features" data-reveal="up">
+        <div class="about-feature">
+          <div class="about-feature-photo">
+            <img src="https://plus.unsplash.com/premium_photo-1683120912204-c16b67c17008?fm=jpg&q=60&w=400&auto=format&fit=crop" alt="20+ Years in Tulsa">
+          </div>
+          <div>
+            <h3>20+ Years in Tulsa</h3>
+            <p>Deep roots in the community and two decades of local job-site experience mean we know Tulsa soil, climate, and what it takes to build outdoor spaces that last.</p>
+          </div>
+        </div>
+        <div class="about-feature">
+          <div class="about-feature-photo">
+            <img src="https://plus.unsplash.com/premium_photo-1747908374041-e54555009312?fm=jpg&q=60&w=400&auto=format&fit=crop" alt="BBB Accredited">
+          </div>
+          <div>
+            <h3>BBB Accredited</h3>
+            <p>Better Business Bureau accreditation reflects our commitment to transparency, honest pricing, and standing behind every project we complete.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Service Areas ─── -->
+<section class="section" id="areas">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label" data-reveal="fade">Where We Work</span>
+      <h2 class="section-title" data-reveal="up">Serving the Greater Tulsa Metro</h2>
+      <p class="section-subtitle" data-reveal="up">From Owasso to Jenks and everywhere in between — Edgington Construction brings the same quality craftsmanship to every corner of northeast Oklahoma.</p>
+    </div>
+    <div class="area-pills">
+      <span class="area-pill">Tulsa</span>
+      <span class="area-pill">Jenks</span>
+      <span class="area-pill">Owasso</span>
+      <span class="area-pill">Broken Arrow</span>
+      <span class="area-pill">Coweta</span>
+      <span class="area-pill">Bixby</span>
+      <span class="area-pill">Skiatook</span>
+      <span class="area-pill">Sand Springs</span>
+      <span class="area-pill">Grand Lake</span>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Testimonials: Dark Island ─── -->
+<section class="dark-island" id="reviews">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label" data-reveal="fade">Client Testimonials</span>
+      <h2 class="section-title" data-reveal="up">What Our Clients Say</h2>
+      <p class="section-subtitle" data-reveal="up">127 Google reviews. 5.0 stars. Here's what real Tulsa homeowners say about working with Edgington Construction.</p>
+    </div>
+    <div class="testimonials-grid">
+
+      <div class="dark-card">
+        <div class="star-row">
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <p class="review-text">"Larry and his guys did a great job replacing my falling down retaining wall. The crew was professional and communicated well."</p>
+        <div class="review-author">— Josh O.</div>
+        <div class="review-meta">Retaining wall replacement &middot; Google</div>
+      </div>
+
+      <div class="dark-card">
+        <div class="star-row">
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <p class="review-text">"Larry and crew did a fantastic job on a couple large drainage projects at our house. Clear communication and follow-up after the job to ensure quality."</p>
+        <div class="review-author">— Gordon Folkins</div>
+        <div class="review-meta">Drainage project &middot; Google</div>
+      </div>
+
+      <div class="dark-card">
+        <div class="star-row">
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <p class="review-text">"Larry and his team did what they said they would and better than they said they would! Fast, friendly, hard working."</p>
+        <div class="review-author">— Ginger Gibson</div>
+        <div class="review-meta">General &middot; Google</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ─── Contact Form ─── -->
+<section class="contact-section" id="contact">
+  <div class="contact-grid">
+
+    <!-- Left: Form Card -->
+    <div class="contact-form-card" data-reveal="up">
+      <h2>Contact Us</h2>
+      <p class="form-subtitle">Enter your details and we'll get back to you.</p>
+      <form action="mailto:edgington.construction.inc@gmail.com" method="POST" enctype="text/plain">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="first-name">First Name *</label>
+            <input type="text" id="first-name" name="first_name" placeholder="John" required>
+          </div>
+          <div class="form-group">
+            <label for="last-name">Last Name *</label>
+            <input type="text" id="last-name" name="last_name" placeholder="Smith" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email" placeholder="john@example.com" required>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number *</label>
+          <input type="tel" id="phone" name="phone" placeholder="(918) 555-0100" required>
+        </div>
+        <div class="form-group">
+          <label for="referral">How did you hear about us? *</label>
+          <select id="referral" name="referral" required>
+            <option value="" disabled selected>Select an option</option>
+            <option value="google">Google Search</option>
+            <option value="google-maps">Google Maps</option>
+            <option value="facebook">Facebook</option>
+            <option value="neighbor">Neighbor / Friend Referral</option>
+            <option value="yard-sign">Yard Sign</option>
+            <option value="website">Our Website</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message *</label>
+          <textarea id="message" name="message" placeholder="Tell us about your project — type of work, approximate timeline, and any questions you have." required></textarea>
+        </div>
+        <button type="submit" class="form-submit">Send Message</button>
+      </form>
+    </div>
+
+    <!-- Right: Contact Info Card -->
+    <div class="contact-info-card" data-reveal="up">
+      <h2>Reach Us Directly</h2>
+      <p class="info-subtitle">We respond quickly and always follow up — that's the Edgington way.</p>
+
+      <div class="contact-info-item">
+        <div class="contact-info-icon">
+          <i data-lucide="phone" stroke-width="1.5"></i>
+        </div>
+        <div>
+          <div class="info-label">Phone</div>
+          <div class="info-value"><a href="tel:9184029909">(918) 402-9909</a></div>
+        </div>
+      </div>
+
+      <div class="contact-info-item">
+        <div class="contact-info-icon">
+          <i data-lucide="mail" stroke-width="1.5"></i>
+        </div>
+        <div>
+          <div class="info-label">Email</div>
+          <div class="info-value"><a href="mailto:edgington.construction.inc@gmail.com">edgington.construction.inc@gmail.com</a></div>
+        </div>
+      </div>
+
+      <div class="contact-info-item">
+        <div class="contact-info-icon">
+          <i data-lucide="map-pin" stroke-width="1.5"></i>
+        </div>
+        <div>
+          <div class="info-label">Address</div>
+          <div class="info-value">10211 E. 46th Place South<br>Tulsa, OK 74146</div>
+        </div>
+      </div>
+
+      <div class="contact-info-item">
+        <div class="contact-info-icon">
+          <i data-lucide="clock" stroke-width="1.5"></i>
+        </div>
+        <div>
+          <div class="info-label">Business Hours</div>
+          <div class="info-value">Mon – Fri: 8:00 AM – 5:00 PM</div>
+        </div>
+      </div>
+
+      <a href="tel:9184029909" class="contact-cta-btn">Call (918) 402-9909 Now</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ─── Footer ─── -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="https://pub.hyperagent.com/api/published/pbf01KSG0J371_HEWW5RJJYCX855FQ/edgington_logo.png" alt="Edgington Construction Inc.">
+          <span class="footer-brand-text">Edgington Construction</span>
+        </div>
+        <p class="footer-desc">Family-owned hardscaping, retaining wall, and outdoor living contractor in Tulsa, Oklahoma. Serving the greater Tulsa metro for over 20 years. BBB Accredited.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i data-lucide="facebook" stroke-width="1.5"></i></a>
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram" stroke-width="1.5"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Retaining Walls</a></li>
+          <li><a href="#services">Outdoor Living</a></li>
+          <li><a href="#services">Patio Design</a></li>
+          <li><a href="#services">Concrete &amp; Masonry</a></li>
+          <li><a href="#services">Landscaping</a></li>
+          <li><a href="#services">Drainage</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Service Areas</h4>
+        <ul>
+          <li><a href="#areas">Tulsa</a></li>
+          <li><a href="#areas">Broken Arrow</a></li>
+          <li><a href="#areas">Owasso</a></li>
+          <li><a href="#areas">Jenks</a></li>
+          <li><a href="#areas">Bixby</a></li>
+          <li><a href="#areas">Sand Springs</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>
+            <a href="tel:9184029909" style="display:flex;align-items:center;gap:12px">
+              <i data-lucide="phone" style="width:20px;height:20px;color:var(--accent);flex-shrink:0" stroke-width="1.5"></i>
+              (918) 402-9909
+            </a>
+          </li>
+          <li>
+            <a href="#contact" style="display:flex;align-items:flex-start;gap:12px">
+              <i data-lucide="map-pin" style="width:20px;height:20px;color:var(--accent);flex-shrink:0;margin-top:2px" stroke-width="1.5"></i>
+              10211 E. 46th Place S.<br>Tulsa, OK 74146
+            </a>
+          </li>
+          <li>
+            <a href="mailto:edgington.construction.inc@gmail.com" style="display:flex;align-items:center;gap:12px">
+              <i data-lucide="mail" style="width:20px;height:20px;color:var(--accent);flex-shrink:0" stroke-width="1.5"></i>
+              Email Us
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Edgington Construction Inc. All rights reserved.</p>
+      <div style="display:flex;gap:24px">
+        <a href="#" style="color:var(--slate-500);text-decoration:none">Privacy Policy</a>
+        <a href="#" style="color:var(--slate-500);text-decoration:none">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ─── Sticky Mobile CTA ─── -->
+<a href="tel:9184029909" class="mobile-cta">Call (918) 402-9909</a>
+
+<script>
+(function(){
+  // Init Lucide icons
+  lucide.createIcons();
+
+  // Force gold fill on all star SVGs in dark cards
+  document.querySelectorAll('.dark-card .star-row svg').forEach(function(svg){
+    svg.setAttribute('fill','#fbbf24');
+    svg.setAttribute('stroke','#fbbf24');
+    svg.style.fill='#fbbf24';
+    svg.style.stroke='#fbbf24';
+    svg.style.color='#fbbf24';
+  });
+
+  // Nav scroll behavior
+  var nav = document.getElementById('main-nav');
+  var hero = document.getElementById('hero');
+  var nIO = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        nav.classList.remove('nav-scrolled');
+      } else {
+        nav.classList.add('nav-scrolled');
+      }
+    });
+  },{threshold:0,rootMargin:'-60px 0px 0px 0px'});
+  nIO.observe(hero);
+
+  // Scroll reveal
+  var reveals = document.querySelectorAll('[data-reveal]');
+  var groups = document.querySelectorAll('.card-grid,.testimonials-grid,.area-pills,.gallery-grid');
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        entry.target.classList.add('visible');
+        io.unobserve(entry.target);
+      }
+    });
+  },{threshold:0.12,rootMargin:'0px 0px -40px 0px'});
+
+  reveals.forEach(function(el){ io.observe(el); });
+  groups.forEach(function(el){ io.observe(el); });
+})();
+</script>
+</body>
+</html>
